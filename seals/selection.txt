@@ -1,0 +1,7 @@
+Historical sample selection
+Scan these public GitHub repositories in order. Take at most four functions from each for variety.
+CalebBell/fluids, CalebBell/ht, CalebBell/chemicals, pyoceans/python-seawater, scipy/scipy, astropy/astropy, scikit-image/scikit-image, statsmodels/statsmodels, pydata/xarray.
+Search commit titles for fix, bug, wrong, incorrect, correction or error. End at 31 December 2025 UTC to allow time for a release. Order by commit date, newest first. Screen up to 100 matches per repository.
+Keep the first ten distinct public Python functions with a docstring and a correction to a formula. Use function name order for ties within one commit. Exclude API changes, new features, exception fixes, formatting changes, infrastructure and tests alone.
+Require positional numeric or array inputs and one finite scalar or array result on both versions. Require a reproducible changed example on a valid input. Require matching Python function text in PyPI releases for the first parent and the fix. Normalize line endings. Use no GitHub code for execution.
+Record exclusions and their reason. Freeze the ten functions, the demonstrations, predictions and exact prompt hashes before any historical model call. No selection by model answer.

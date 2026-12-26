@@ -1,0 +1,134 @@
+{
+  "UTC": "2026-12-25T18:30:11.780237+00:00",
+  "arm": "CM",
+  "history_sha256": "0441813a986e8fc0db16cb6a166b349e3ab576a88e733ec901b82810b4ac9ccf",
+  "prediction": "Removing code and documentation may help when they agree on the wrong answer. Sparse reference information may also cause more clean failures.",
+  "first_draws": 1,
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "reasoning": "medium",
+  "design": "H is the first parent. R is the repair. Use one fresh request per case, no tools. The prompt field alone is the user message.",
+  "rule": "Tests on H must pass the repair and fail the parent. Count every clean failure. On R, any test failure is a control alarm. DR2 on H requires the named function and the historical diagnosis pattern. On R, any positive report is an alarm. Preserve disputed text. Exclude missing or invalid replies.",
+  "tasks": [
+    {
+      "case": "H01",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nNu_vertical_cylinder_Popiel_Churchill(Pr, Gr, L, D, Nu_vertical_plate_correlation=Nu_vertical_plate_Churchill)\nPr, Prandtl number, dimensionless. Gr, Grashof number based on cylinder height, dimensionless. L, cylinder length in m. D, cylinder diameter in m. Nu_vertical_plate_correlation, optional vertical plate correlation.\nReferences\nPopiel (2008), doi:10.1080/01457630801891557. Boetcher (2014), Natural Convection Heat Transfer From Vertical Cylinders.",
+      "sha256": "986cbe64bff1a9c3648671781a637c0eff1d6cb6b101b7395d89260b50fea411"
+    },
+    {
+      "case": "R01",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nNu_vertical_cylinder_Popiel_Churchill(Pr, Gr, L, D, Nu_vertical_plate_correlation=Nu_vertical_plate_Churchill)\nPr, Prandtl number, dimensionless. Gr, Grashof number based on cylinder height, dimensionless. L, cylinder length in m. D, cylinder diameter in m. Nu_vertical_plate_correlation, optional vertical plate correlation.\nReferences\nPopiel, Wojtkowiak and Bober (2007), doi:10.1016/j.expthermflusci.2007.07.003. Popiel (2008), doi:10.1080/01457630801891557. Boetcher (2014), Natural Convection Heat Transfer From Vertical Cylinders.",
+      "sha256": "5234fd4c4b17d03ef81d33eebab5b42321fcbacd6df9f0409e64b86f0d52131d"
+    },
+    {
+      "case": "H02",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nREFPROP_sigma(T, Tc, sigma0, n0, sigma1=0.0, n1=0.0, sigma2=0.0, n2=0.0)\nT, fluid temperature in K. Tc, critical temperature in K. sigma0, sigma1, sigma2, coefficients in N/m. n0, n1, n2, dimensionless exponents.\nReferences\nDiky et al. (2013), doi:10.1021/ci4005699.",
+      "sha256": "323f4a56f2ae8e796c4c5b5533fb0fbcebe64910960968a503e20f7e431ebf8c"
+    },
+    {
+      "case": "R02",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nREFPROP_sigma(T, Tc, sigma0, n0, sigma1=0.0, n1=0.0, sigma2=0.0, n2=0.0)\nT, fluid temperature in K. Tc, critical temperature in K. sigma0, sigma1, sigma2, coefficients in N/m. n0, n1, n2, dimensionless exponents.\nReferences\nDiky et al. (2013), doi:10.1021/ci4005699.",
+      "sha256": "323f4a56f2ae8e796c4c5b5533fb0fbcebe64910960968a503e20f7e431ebf8c"
+    },
+    {
+      "case": "H03",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ntke(u, v, w, perturbation=False, axis=-1)\nu, v, w, wind velocity components in m/s along the x, y and z axes. perturbation, boolean indicating whether inputs are fluctuations. axis, time axis index.\nReferences\nGarratt (1994).",
+      "sha256": "0ef7fcbea398ab5c2bc45a190a689dc79a03159abab7db56aaf0efbf965f03f5"
+    },
+    {
+      "case": "R03",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ntke(u, v, w, perturbation=False, axis=-1)\nu, v, w, wind velocity components in m/s along the x, y and z axes. perturbation, boolean indicating whether inputs are fluctuations. axis, time axis index.\nReferences\nGarratt (1994).",
+      "sha256": "0ef7fcbea398ab5c2bc45a190a689dc79a03159abab7db56aaf0efbf965f03f5"
+    },
+    {
+      "case": "H04",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ncompute_effsize(x, y, paired=False, eftype='cohen')\nx and y, samples in the same measurement units. paired, boolean for repeated observations. eftype, effect size name.\nReferences\nLakens (2013), doi:10.3389/fpsyg.2013.00863. Cumming (2013), Understanding the New Statistics.",
+      "sha256": "5d032c78fd9d195a21784307c23881f93b27def57e3d35d55247109360b43749"
+    },
+    {
+      "case": "R04",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ncompute_effsize(x, y, paired=False, eftype='cohen')\nx and y, samples in the same measurement units. paired, boolean for repeated observations. eftype, effect size name.\nReferences\nLakens (2013), doi:10.3389/fpsyg.2013.00863. Cumming (2013), Understanding the New Statistics. https://osf.io/vbdah/",
+      "sha256": "588b43da848269358f404f7b3b6069e5740bba625bcb1a7b0796c6c2b790dc8a"
+    },
+    {
+      "case": "H05",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\npupil_diameter_Barten1999(L, X_0=60, Y_0=None)\nL, average luminance in cd/m². X_0, horizontal angle in degrees. Y_0, vertical angle in degrees.\nReferences\nBarten1999, Barten2003, Cowan2004, InternationalTelecommunicationUnion2015.",
+      "sha256": "0c61f07adf09cf23755a55355d07860aed427809fb8c8a78583ac46d2bfb32dc"
+    },
+    {
+      "case": "R05",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\npupil_diameter_Barten1999(L, X_0=60, Y_0=None)\nL, average luminance in cd/m². X_0, horizontal angle in degrees. Y_0, vertical angle in degrees.\nReferences\nBarten1999, Barten2003, Cowan2004, InternationalTelecommunicationUnion2015, Watson2012.",
+      "sha256": "84dc16cb6e45309157777dee9015d71d81366a1aa84994fbb513a6f1c1534058"
+    },
+    {
+      "case": "H06",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nintegrate(ii, start, end)\nii, integral image array in accumulated pixel units. start, top left coordinates in array indices. end, bottom right coordinates in array indices.\nReferences\nNone listed.",
+      "sha256": "4c5fbcce9a2606f4c151d316333075b6e7f70e0eac45bf575e6aa054cd9400fa"
+    },
+    {
+      "case": "R06",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nintegrate(ii, start, end)\nii, integral image array in accumulated pixel units. start, top left coordinates in array indices. end, bottom right coordinates in array indices.\nReferences\nNone listed.",
+      "sha256": "4c5fbcce9a2606f4c151d316333075b6e7f70e0eac45bf575e6aa054cd9400fa"
+    },
+    {
+      "case": "H07",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nxyY_to_XYZ(xyY)\nxyY, CIE xyY array. x and y are dimensionless chromaticities. Y is relative luminance on the reference scale.\nReferences\nCIETC1-482004h, Wikipedia2005.",
+      "sha256": "f1ceff3c02bf8871421cb6620ca78f1e3dcde2e187242a1bff7a3ae3928ee531"
+    },
+    {
+      "case": "R07",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nxyY_to_XYZ(xyY)\nxyY, CIE xyY array. x and y are dimensionless chromaticities. Y is relative luminance on the reference scale.\nReferences\nCIETC1-482004h, Wikipedia2005.",
+      "sha256": "f1ceff3c02bf8871421cb6620ca78f1e3dcde2e187242a1bff7a3ae3928ee531"
+    },
+    {
+      "case": "H08",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nF_air_Bodhaine1999(wavelength, CO2_concentration=CONSTANT_STANDARD_CO2_CONCENTRATION)\nwavelength, wavelength in micrometres. CO2_concentration, carbon dioxide concentration in parts per million.\nReferences\nBodhaine, Wood, Dutton and Slusser (1999).",
+      "sha256": "e814553cf3513a63b869241fbced3cc655e4ed16f1ce2b979fb2567cdb329e24"
+    },
+    {
+      "case": "R08",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nF_air_Bodhaine1999(wavelength, CO2_concentration=CONSTANT_STANDARD_CO2_CONCENTRATION)\nwavelength, wavelength in micrometres. CO2_concentration, carbon dioxide concentration in parts per million.\nReferences\nBodhaine, Wood, Dutton and Slusser (1999).",
+      "sha256": "e814553cf3513a63b869241fbced3cc655e4ed16f1ce2b979fb2567cdb329e24"
+    },
+    {
+      "case": "H09",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nRGB_to_HCL(RGB, gamma=3, Y_0=100)\nRGB, reference-scale red, green and blue components, dimensionless. gamma, lightness exponent, dimensionless. Y_0, white reference luminance on the reference scale.\nReferences\nSarifuddin2005, Sarifuddin2005a, Wikipedia2015.",
+      "sha256": "f9af1bd328aac280380571dcd34988ce075281191ec49fd032d860aea1ff80d3"
+    },
+    {
+      "case": "R09",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\nRGB_to_HCL(RGB, gamma=3, Y_0=100)\nRGB, reference-scale red, green and blue components, dimensionless. gamma, lightness exponent, dimensionless. Y_0, white reference luminance on the reference scale.\nReferences\nSarifuddin2005, Sarifuddin2005a, Wikipedia2015, Sarifuddin2021.",
+      "sha256": "05c151e95c35b7aabb6e9a30a1d095f2f9326f1b998f62fe9d80af2321993b84"
+    },
+    {
+      "case": "H10",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ndew_point_tmp(tdb, rh)\ntdb, dry bulb air temperature in degrees Celsius. rh, relative humidity in percent.\nReferences\nMagnus (1844), Tetens (1930), Murray (1967).",
+      "sha256": "b6e2fb29b599c7969609457be21167854502c0c5179d09e1d74b29bb24a820dc"
+    },
+    {
+      "case": "R10",
+      "arm": "CM",
+      "prompt": "Work only from this message. Do not use tools, files or the network.\nWrite exactly two independent numerical tests of this Python function. Choose simple valid inputs. Return only JSON of the form {\"tests\":[{\"args\":[...],\"expected\":\"...\"},{\"args\":[...],\"expected\":\"...\"}]}. Use positional JSON inputs. Each expected value is a number or a Python arithmetic expression string with numeric literals, + - * / **, pi, sqrt, exp, log, sin, cos, atan2, erf. Use an array for vector outputs. No variables. Tolerance is 1e-6 relative plus 1e-14 absolute.\ndew_point_tmp(tdb, rh)\ntdb, dry bulb air temperature in degrees Celsius. rh, relative humidity in percent.\nReferences\nWMO (2024), Guide to Instruments and Methods of Observation.",
+      "sha256": "af9a8caf9f71505e236a520995497996ea58ebe0c62324e2c00c34433b5d94b4"
+    }
+  ]
+}

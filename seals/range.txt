@@ -1,0 +1,3 @@
+The available pairs may leave a gap below ten. I stop further source downloads to respect the data limit. Use the same repository and title order for one more tier.
+Only accept a release that differs from its commit by an added range check that raises an exception outside the documented input range. Remove that one check for the syntax comparison only. Keep the release check for execution. Require both inputs and tests to stay in the shared valid range. Keep other conditions unchanged.
+This adds a case after the source screen and before any model answer about these fixes. Report results with and without this tier.

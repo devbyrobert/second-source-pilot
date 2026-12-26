@@ -1,0 +1,3 @@
+Supplement if fewer than ten full text pairs qualify. Keep all full text matches first. Continue in the same repository order and title order. Keep the four case limit per repository.
+Require the same executable function statements in a parent release and a fixed release on PyPI. Compare Python syntax trees without docstrings, comments, formatting and annotations. Keep the argument order and defaults. Use exact parent text for every documentation prompt. Execute only code from PyPI. Record each match tier.
+If this still yields fewer than ten, scan the prior 100 title hits in the same repository order. Apply the same rules. No historical calls until the final seal.
