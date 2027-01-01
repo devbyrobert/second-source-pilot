@@ -37,12 +37,15 @@ class Handler(BaseHTTPRequestHandler):
         finally:
             with s.lock:s.active-=1
 
+class Server(ThreadingHTTPServer):
+    request_queue_size=64   # the default of 5 resets some of 8 parallel connections
+
 class ApiTest(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.file=Path(self.temp.name)/'results.jsonl'
-        s=self.s=ThreadingHTTPServer(('127.0.0.1',0),Handler)
+        s=self.s=Server(('127.0.0.1',0),Handler)
         s.active=s.peak=0
         s.calls=[]
         s.lock=threading.Lock()

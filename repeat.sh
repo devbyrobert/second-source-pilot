@@ -15,4 +15,6 @@ for t in replay test_api_run test_paired; do
   env -i PATH="$PATH" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
     "$VENV/bin/python" -B "harness/$t.py"
 done
+env -i PATH="$PATH" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 \
+  "$VENV/bin/python" -B run2/repeat.py
 echo "REPEAT OK"

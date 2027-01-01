@@ -2,6 +2,10 @@
 
 These licence files are verbatim copies. Public attribution lines belong to the upstream authors. The original source files and exact commits appear in the case tables. The planted cases change one expression at a time. Historical pairs retain the public pre-fix and post-fix function text.
 
+## Second run
+
+The prompts and ledgers in `run2/` quote the same functions of the same releases and commits as the first run. The same notices below apply. Our code in `run2/` is under the BSD 3-Clause licence in `LICENSE`. Our text and data there are under `LICENSE-DATA`.
+
 ## Seven installed releases
 
 - fluids-1.2.0 · [LICENSE.txt](fluids-1.2.0-LICENSE.txt)

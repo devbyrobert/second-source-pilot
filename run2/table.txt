@@ -1,0 +1,62 @@
+gpt-4.1 d1 B   caught 4/32 (of 40) | control alarms 4/16 | clean-test fails on faults 40 | real fixes 0/0 fails 0 | invalid 12 | $0.097
+gpt-4.1 d1 C   caught 24/30 (of 40) | control alarms 4/16 | clean-test fails on faults 5 | real fixes 0/0 fails 0 | invalid 14 | $0.076
+gpt-4.1 d1 B2  caught 12/36 (of 40) | control alarms 3/17 | clean-test fails on faults 34 | real fixes 2/6 fails 4 | invalid 11 | $0.122
+gpt-4.1 d1 BR  caught 12/33 (of 40) | control alarms 5/16 | clean-test fails on faults 32 | real fixes 0/5 fails 7 | invalid 16 | $0.158
+gpt-4.1 d1 CR  caught 25/33 (of 40) | control alarms 4/18 | clean-test fails on faults 9 | real fixes 0/7 fails 8 | invalid 12 | $0.135
+gpt-4.1 d1 W   caught 18/32 (of 40) | control alarms 6/17 | clean-test fails on faults 22 | real fixes 0/0 fails 0 | invalid 11 | $0.148
+  C-B 20 p=3.6e-05   B2-B 8 p=0.021
+  CR-BR 13 p=0.0044   W-BR 6 p=0.24
+gpt-4.1 d2 B   caught 3/32 (of 40) | control alarms 4/16 | clean-test fails on faults 42 | real fixes 0/0 fails 0 | invalid 12 | $0.097
+gpt-4.1 d2 C   caught 24/33 (of 40) | control alarms 5/18 | clean-test fails on faults 10 | real fixes 0/0 fails 0 | invalid 9 | $0.070
+gpt-4.1 d2 B2  caught 11/33 (of 40) | control alarms 3/16 | clean-test fails on faults 33 | real fixes 2/6 fails 4 | invalid 15 | $0.123
+gpt-4.1 d2 BR  caught 14/34 (of 40) | control alarms 4/16 | clean-test fails on faults 30 | real fixes 0/5 fails 6 | invalid 15 | $0.163
+gpt-4.1 d2 CR  caught 24/33 (of 40) | control alarms 2/17 | clean-test fails on faults 12 | real fixes 1/6 fails 5 | invalid 14 | $0.141
+gpt-4.1 d2 W   caught 18/29 (of 40) | control alarms 6/17 | clean-test fails on faults 15 | real fixes 0/0 fails 0 | invalid 14 | $0.153
+  C-B 21 p=9.5e-07   B2-B 8 p=0.0078
+  CR-BR 10 p=0.021   W-BR 4 p=0.39
+gpt-5.2 d1 B   caught 2/40 (of 40) | control alarms 0/20 | clean-test fails on faults 50 | real fixes 0/0 fails 0 | invalid 0 | $0.665
+gpt-5.2 d1 C   caught 34/40 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 0/0 fails 0 | invalid 0 | $0.842
+gpt-5.2 d1 B2  caught 34/39 (of 40) | control alarms 0/19 | clean-test fails on faults 2 | real fixes 5/10 fails 2 | invalid 2 | $1.050
+gpt-5.2 d1 BR  caught 5/40 (of 40) | control alarms 1/20 | clean-test fails on faults 43 | real fixes 0/10 fails 7 | invalid 0 | $1.197
+gpt-5.2 d1 CR  caught 29/39 (of 40) | control alarms 2/20 | clean-test fails on faults 2 | real fixes 0/10 fails 11 | invalid 1 | $1.269
+gpt-5.2 d1 W   caught 31/39 (of 40) | control alarms 4/20 | clean-test fails on faults 7 | real fixes 0/0 fails 0 | invalid 1 | $1.012
+  C-B 32 p=4.1e-09   B2-B 32 p=4.7e-10
+  CR-BR 24 p=3e-06   W-BR 26 p=2.6e-06
+gpt-5.2 d2 BR  caught 6/38 (of 40) | control alarms 2/20 | clean-test fails on faults 39 | real fixes 0/10 fails 9 | invalid 2 | $1.158
+gpt-5.2 d2 W   caught 29/40 (of 40) | control alarms 3/19 | clean-test fails on faults 8 | real fixes 0/0 fails 0 | invalid 1 | $0.890
+gpt-6-luna d1 B   caught 6/38 (of 40) | control alarms 0/19 | clean-test fails on faults 48 | real fixes 0/0 fails 0 | invalid 3 | $0.016
+gpt-6-luna d1 C   caught 31/38 (of 40) | control alarms 0/20 | clean-test fails on faults 2 | real fixes 0/0 fails 0 | invalid 2 | $0.012
+gpt-6-luna d1 B2  caught 32/39 (of 40) | control alarms 1/19 | clean-test fails on faults 5 | real fixes 6/9 fails 0 | invalid 3 | $0.017
+gpt-6-luna d1 BR  caught 8/39 (of 40) | control alarms 1/20 | clean-test fails on faults 35 | real fixes 0/9 fails 8 | invalid 2 | $0.023
+gpt-6-luna d1 CR  caught 27/39 (of 40) | control alarms 3/19 | clean-test fails on faults 9 | real fixes 1/10 fails 9 | invalid 2 | $0.024
+gpt-6-luna d1 W   caught 31/38 (of 40) | control alarms 0/19 | clean-test fails on faults 14 | real fixes 0/0 fails 0 | invalid 3 | $0.020
+  C-B 25 p=4.2e-07   B2-B 26 p=2.2e-07
+  CR-BR 19 p=6.6e-05   W-BR 23 p=1.5e-06
+gpt-6-luna d2 BR  caught 9/38 (of 40) | control alarms 2/20 | clean-test fails on faults 38 | real fixes 0/9 fails 8 | invalid 3 | $0.021
+gpt-6-luna d2 CR  caught 28/36 (of 40) | control alarms 2/20 | clean-test fails on faults 2 | real fixes 0/9 fails 9 | invalid 5 | $0.028
+gpt-6.2-sol d1 B   caught 3/40 (of 40) | control alarms 0/20 | clean-test fails on faults 46 | real fixes 0/0 fails 0 | invalid 0 | $0.122
+gpt-6.2-sol d1 C   caught 37/40 (of 40) | control alarms 0/20 | clean-test fails on faults 1 | real fixes 0/0 fails 0 | invalid 0 | $0.084
+gpt-6.2-sol d1 B2  caught 40/40 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 9/10 fails 0 | invalid 0 | $0.136
+gpt-6.2-sol d1 BR  caught 5/40 (of 40) | control alarms 0/20 | clean-test fails on faults 52 | real fixes 0/10 fails 9 | invalid 0 | $0.193
+gpt-6.2-sol d1 CR  caught 38/39 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 1/10 fails 5 | invalid 1 | $0.181
+gpt-6.2-sol d1 W   caught 38/40 (of 40) | control alarms 0/20 | clean-test fails on faults 1 | real fixes 0/0 fails 0 | invalid 0 | $0.158
+  C-B 34 p=1.2e-10   B2-B 37 p=1.5e-11
+  CR-BR 33 p=2.3e-10   W-BR 33 p=2.3e-10
+gpt-6.3-astra d1 B   caught 1/40 (of 40) | control alarms 0/20 | clean-test fails on faults 47 | real fixes 0/0 fails 0 | invalid 0 | $0.382
+gpt-6.3-astra d1 C   caught 37/40 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 0/0 fails 0 | invalid 0 | $0.334
+gpt-6.3-astra d1 B2  caught 40/40 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 7/10 fails 0 | invalid 0 | $0.475
+gpt-6.3-astra d1 BR  caught 4/40 (of 40) | control alarms 0/20 | clean-test fails on faults 50 | real fixes 0/10 fails 9 | invalid 0 | $0.655
+gpt-6.3-astra d1 CR  caught 36/40 (of 40) | control alarms 0/20 | clean-test fails on faults 0 | real fixes 1/10 fails 4 | invalid 0 | $0.580
+gpt-6.3-astra d1 W   caught 38/40 (of 40) | control alarms 0/20 | clean-test fails on faults 2 | real fixes 0/0 fails 0 | invalid 0 | $0.544
+  C-B 36 p=2.9e-11   B2-B 39 p=3.6e-12
+  CR-BR 32 p=4.7e-10   W-BR 34 p=1.2e-10
+
+Paired on the faults with a valid reply in both arms (gain of the better arm / n):
+gpt-4.1 d1 C-B +18/28 p=0.00012  B2-B +6/31 p=0.07  CR-BR +11/28 p=0.0034  W-BR +3/28 p=0.61
+gpt-4.1 d2 C-B +20/28 p=1.9e-06  B2-B +7/29 p=0.016  CR-BR +10/28 p=0.0063  W-BR +5/28 p=0.23
+gpt-5.2 d1 C-B +32/40 p=4.1e-09  B2-B +32/39 p=4.7e-10  CR-BR +24/39 p=3e-06  W-BR +27/39 p=4.6e-07
+gpt-5.2 d2 W-BR +22/38 p=4.8e-07
+gpt-6-luna d1 C-B +25/38 p=4.2e-07  B2-B +25/37 p=4.2e-07  CR-BR +19/38 p=2.1e-05  W-BR +23/37 p=1.5e-06
+gpt-6-luna d2 CR-BR +20/34 p=1.1e-05
+gpt-6.2-sol d1 C-B +34/40 p=1.2e-10  B2-B +37/40 p=1.5e-11  CR-BR +33/39 p=2.3e-10  W-BR +33/40 p=2.3e-10
+gpt-6.3-astra d1 C-B +36/40 p=2.9e-11  B2-B +39/40 p=3.6e-12  CR-BR +32/40 p=4.7e-10  W-BR +34/40 p=1.2e-10
